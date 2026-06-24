@@ -1,4 +1,8 @@
 # Traffic Demand Prediction using LightGBM
+## Working demo
+https://huggingface.co/spaces/sruthii06/Traffic-Deman_prediction
+
+---
 
 ## Overview
 This project predicts traffic demand using machine learning techniques and feature engineering. Multiple regression models were explored, and a LightGBM model was trained and saved for deployment.
